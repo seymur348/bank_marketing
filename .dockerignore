@@ -1,0 +1,8 @@
+.venv
+.idea
+.git
+data
+models
+notebooks
+__pycache__
+.pytest_cache
